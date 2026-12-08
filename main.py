@@ -19,9 +19,8 @@ One sentence, no links, well under 280 characters.
 import os
 
 ENTRY = (
-    "You drive like someone who always lets strangers merge in traffic, "
-    "and somewhere a late commuter just whispered 'thank you' to a person "
-    "they'll never meet \u2014 you."
+    "You have a smile that makes strangers feel like they just remembered "
+    "something good \u2014 keep using it, it's working."
 )
 
 
